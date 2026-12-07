@@ -1,0 +1,12 @@
+PS C:\Day 1> ollama --version
+ollama version is 0.40.21
+PS C:\Day 1> ollama list
+NAME               ID              SIZE      MODIFIED     
+llama3.1:latest    46e0c10c039e    4.9 GB    19 hours ago    
+PS C:\Day 1> ollama run llama3.1:latest
+>>> hi kaviya
+Hello! It's nice to meet you. Is there something I can help you with or would you like to 
+chat?
+
+>>> /bye
+PS C:\Day 1> 

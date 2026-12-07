@@ -1,0 +1,4 @@
+### Key Takeaway
+
+AI isn’t magic; it’s a set of computer programs that learn from data and use that learning to perform tasks that usually need a brain. The more good data and better training it gets, the smarter it becomes—just like practice makes a person better at a skill.
+PS C:\Day 1> 

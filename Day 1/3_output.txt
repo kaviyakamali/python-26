@@ -1,0 +1,18 @@
+Chat Turn 1:
+Loop over a list by using a `for` loop, which assigns each element to a temporary variable one at a time. Inside the loop you can process or print the element as needed.  
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+for item in items:
+    print(item)   # prints each food name on its own line
+```
+Chat Turn 2 (remembers Turn 1):
+Use `str.startswith('m')` inside the loop to test each word, and only `print` when the test is true.  
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+for item in items:
+    if item.startswith('m'):      # true only for words that begin with 'm'
+        print(item)
+```
+PS C:\Day 1> 
